@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #070b14;
+  --surface: #111a2e;
+  --surface-2: #1a2642;
+  --surface-3: #223255;
+  --text: #e8eefc;
+  --text-dim: #8da0c6;
+  --border: rgba(255,255,255,0.08);
+  --green: #22c55e;
+  --yellow: #facc15;
+  --orange: #fb923c;
+  --red: #ef4444;
+  --accent: #5ee9ff;
+}
+
+* { font-family: "Plus Jakarta Sans", system-ui, sans-serif; }
+.mono { font-family: "JetBrains Mono", monospace; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: clip;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: var(--surface-3); border-radius: 10px; }
+
+/* animations */
+@keyframes pulse-red {
+  0%,100% { box-shadow: 0 0 0 0 rgba(239,68,68,0.6), 0 0 40px rgba(239,68,68,0.25); }
+  50% { box-shadow: 0 0 0 18px rgba(239,68,68,0), 0 0 60px rgba(239,68,68,0.5); }
+}
+@keyframes drift {
+  0% { transform: translateX(0) translateY(0); }
+  50% { transform: translateX(8px) translateY(-6px); }
+  100% { transform: translateX(0) translateY(0); }
+}
